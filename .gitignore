@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / build output
+node_modules/
+dist/
+coverage/
+
+# Local data, indexes, and logs
+backend/chroma_db/
+data/chroma_db/
+data/clean_txts/*
+!data/clean_txts/.gitkeep
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+!data/clean_txts/sample.txt
